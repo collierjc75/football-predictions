@@ -94,6 +94,7 @@ body{background:var(--bg);color:var(--ink);margin:0;padding:0;font:15px/1.45 -ap
 .ftab:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .ftip{margin:12px max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));padding:10px 12px;border:1px solid var(--line);
   border-radius:10px;background:var(--card);font-size:13.5px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.ftip[hidden],.ftip [hidden]{display:none}
 .ftip button{font:600 13.5px inherit;font-family:inherit;min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);
   background:var(--bg);color:var(--ink);cursor:pointer}
 .ftip button.go{background:var(--acc);border-color:var(--acc);color:#fff}
@@ -102,7 +103,7 @@ body{background:var(--bg);color:var(--ink);margin:0;padding:0;font:15px/1.45 -ap
 @media(min-width:900px){.fbar,.fpane,.ftip,.ffoot{padding-left:26px;padding-right:26px}}
 
 </style></head><body>
-<!--SVFB_BUILT=1796519865-->
+<!--SVFB_BUILT=1796519875-->
 <header class="fbar"><div class="nm">ServeVolley <span>Football</span></div><div class="dt">Sat, Dec 5</div></header>
 <div class="ftip" id="ftip" hidden><span class="tx"></span><span><button type="button" class="go" hidden>Install</button> <button type="button" class="no">Not now</button></span></div>
 <main><section id="pane-nfl" class="fpane on" aria-label="NFL"><div class="wrap"><h1>Predictions — NFL</h1>
@@ -185,7 +186,7 @@ body{background:var(--bg);color:var(--ink);margin:0;padding:0;font:15px/1.45 -ap
 <nav class="fnav" aria-label="Sport"><div class="in" role="tablist"><button type="button" class="ftab on" role="tab" aria-selected="true" data-p="nfl" onclick="ftab('nfl')">NFL<small>Pro</small></button><button type="button" class="ftab" role="tab" aria-selected="false" data-p="cfb" onclick="ftab('cfb')">College<small>FBS and FCS</small></button></div></nav>
 <script>
 (function(){
-  var BUILT = 1796519865, KEY = "svfb_tab", SKEY = "svfb_scroll";
+  var BUILT = 1796519875, KEY = "svfb_tab", SKEY = "svfb_scroll";
   function show(p, keep){
     document.querySelectorAll(".ftab").forEach(function(b){ var on = b.dataset.p === p; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
     document.querySelectorAll(".fpane").forEach(function(x){ x.classList.toggle("on", x.id === "pane-" + p); });
